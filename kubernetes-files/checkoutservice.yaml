@@ -27,7 +27,11 @@ spec:
                 - ALL
             privileged: false
             readOnlyRootFilesystem: true
+<<<<<<< HEAD
           image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/checkoutservice:1
+=======
+          image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/checkoutservice:2
+>>>>>>> b706916 (changing service)
           ports:
           - containerPort: 5050
           readinessProbe:
@@ -64,7 +68,7 @@ kind: Service
 metadata:
   name: checkoutservice
 spec:
-  type: ClusterIP
+  type: loadBalancer
   selector:
     app: checkoutservice
   ports:

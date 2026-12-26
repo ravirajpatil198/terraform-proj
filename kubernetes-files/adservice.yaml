@@ -28,7 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/adservice:1
+        image: 253291597598.dkr.ecr.ap-south-1.amazonaws.com/adservice:9
         ports:
         - containerPort: 9555
         env:
@@ -57,7 +57,7 @@ kind: Service
 metadata:
   name: adservice
 spec:
-  type: ClusterIP
+  type: loadBalancer
   selector:
     app: adservice
   ports:

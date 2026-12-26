@@ -55,7 +55,7 @@ kind: Service
 metadata:
   name: productcatalogservice
 spec:
-  type: ClusterIP
+  type: loadBalancer
   selector:
     app: productcatalogservice
   ports:

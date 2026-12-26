@@ -55,7 +55,7 @@ kind: Service
 metadata:
   name: shippingservice
 spec:
-  type: ClusterIP
+  type: loadBalancer
   selector:
     app: shippingservice
   ports:
