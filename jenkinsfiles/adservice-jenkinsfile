@@ -3,8 +3,8 @@ pipeline {
 
     environment {
         GIT_REPO_NAME = "micro-service"
-        GIT_EMAIL = "gsharma1298@gmail.com"
-        GIT_USER_NAME = "gsharma1298"
+        GIT_EMAIL = "patilraviraj198@gmail.com"
+        GIT_USER_NAME = "patilraviraj198"
         IMAGE_NAME = "adservice"
         REPO_URL = "253291597598.dkr.ecr.ap-south-1.amazonaws.com/adservice"
         YAML_FILE = "adservice.yaml"
@@ -20,7 +20,7 @@ pipeline {
 
         stage('Checkout from Git') {
             steps {
-                git branch: 'master', url: 'https://github.com/gsharma1298/micro-service.git'
+                git branch: 'dev', url: 'https://github.com/ravirajpatil198/terraform-proj.git'
             }
         }
 
@@ -40,14 +40,14 @@ pipeline {
             steps {
                 script {
                     sh '''
-                aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin 253291597598.dkr.ecr.ap-south-1.amazonaws.com    
-		docker tag adservice:latest 253291597598.dkr.ecr.ap-south-1.amazonaws.com/adservice:${BUILD_NUMBER}
-                    docker push 253291597598.dkr.ecr.ap-south-1.amazonaws.com/adservice:${BUILD_NUMBER}
+                aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin 193176397880.dkr.ecr.ap-south-1.amazonaws.com    
+		docker tag adservice:latest 193176397880.dkr.ecr.ap-south-1.amazonaws.com/adservice:${BUILD_NUMBER}
+                    docker push 193176397880.dkr.ecr.ap-south-1.amazonaws.com/adservice:${BUILD_NUMBER}
                     '''
                 }
             }
         }
-
+z
     stage('Update Deployment file') {
             steps {
                 dir('kubernetes-files') {
