@@ -27,11 +27,7 @@ spec:
                 - ALL
             privileged: false
             readOnlyRootFilesystem: true
-<<<<<<< HEAD
-          image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/checkoutservice:1
-=======
           image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/checkoutservice:2
->>>>>>> b706916 (changing service)
           ports:
           - containerPort: 5050
           readinessProbe:

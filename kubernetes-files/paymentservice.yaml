@@ -28,11 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-<<<<<<< HEAD
-        image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/paymentservice:2
-=======
         image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/paymentservice:1
->>>>>>> b706916 (changing service)
         ports:
         - containerPort: 50051
         env:

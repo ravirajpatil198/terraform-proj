@@ -28,11 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-<<<<<<< HEAD
-        image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/loadgenerator:1
-=======
         image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/cartservice:1
->>>>>>> b706916 (changing service)
         ports:
         - containerPort: 7070
         env:

@@ -28,11 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-<<<<<<< HEAD
-        image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:3
-=======
         image: 193176397880.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:2
->>>>>>> b706916 (changing service)
         ports:
         - containerPort: 8080
         readinessProbe:
