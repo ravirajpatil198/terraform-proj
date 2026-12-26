@@ -59,7 +59,7 @@ kind: Service
 metadata:
   name: recommendationservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: recommendationservice
   ports:

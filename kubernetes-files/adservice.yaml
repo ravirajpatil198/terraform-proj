@@ -57,7 +57,7 @@ kind: Service
 metadata:
   name: adservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: adservice
   ports:

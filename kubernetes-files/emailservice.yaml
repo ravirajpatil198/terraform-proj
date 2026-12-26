@@ -57,7 +57,7 @@ kind: Service
 metadata:
   name: emailservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: emailservice
   ports:

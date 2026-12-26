@@ -56,7 +56,7 @@ kind: Service
 metadata:
   name: redis-cart
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: redis-cart
   ports:

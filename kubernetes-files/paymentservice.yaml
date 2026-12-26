@@ -55,7 +55,7 @@ kind: Service
 metadata:
   name: paymentservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: paymentservice
   ports:

@@ -64,7 +64,7 @@ kind: Service
 metadata:
   name: checkoutservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: checkoutservice
   ports:

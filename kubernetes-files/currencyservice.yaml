@@ -56,7 +56,7 @@ kind: Service
 metadata:
   name: currencyservice
 spec:
-  type: loadBalancer
+  type: ClusterIP
   selector:
     app: currencyservice
   ports:
