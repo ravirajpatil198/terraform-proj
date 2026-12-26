@@ -126,6 +126,9 @@ if id jenkins >/dev/null 2>&1; then
   usermod -aG docker jenkins
 fi
 
+systemctl restart docker
+systemctl restart jenkins
+
 # ============================================================
 # 11. Install Trivy
 # ============================================================

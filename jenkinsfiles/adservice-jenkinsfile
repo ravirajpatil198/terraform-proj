@@ -2,9 +2,9 @@ pipeline {
     agent any 
 
     environment {
-        GIT_REPO_NAME = "micro-service"
+        GIT_REPO_NAME = "terraform-proj"
         GIT_EMAIL = "patilraviraj198@gmail.com"
-        GIT_USER_NAME = "patilraviraj198"
+        GIT_USER_NAME = "ravirajpatil198"
         IMAGE_NAME = "adservice"
         REPO_URL = "253291597598.dkr.ecr.ap-south-1.amazonaws.com/adservice"
         YAML_FILE = "adservice.yaml"
