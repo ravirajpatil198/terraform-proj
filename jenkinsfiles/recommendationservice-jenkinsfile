@@ -11,8 +11,8 @@ pipeline {
 
         stage('Checkout from Git') {
             steps {
-                git branch: 'master',
-                    url: 'https://github.com/gsharma1298/micro-service.git'
+                git branch: 'dev',
+                    url: 'https://github.com/ravirajpatil198/terraform-proj.git'
             }
         }
 
@@ -38,15 +38,15 @@ pipeline {
                         aws ecr get-login-password --region ap-south-1 | \
                         docker login \
                         --username AWS \
-                        --password-stdin 253291597598.dkr.ecr.ap-south-1.amazonaws.com
+                        --password-stdin 193176397880.dkr.ecr.ap-south-1.amazonaws.com
 
                         # Tag Docker image
                         docker tag recommendationservice:latest \
-                        253291597598.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:${BUILD_NUMBER}
+                        193176397880.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:${BUILD_NUMBER}
 
                         # Push Docker image
                         docker push \
-                        253291597598.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:${BUILD_NUMBER}
+                        193176397880.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice:${BUILD_NUMBER}
                     '''
                 }
             }
@@ -54,11 +54,11 @@ pipeline {
 
         stage('Update Deployment file') {
             environment {
-                GIT_REPO_NAME = "micro-service"
-                GIT_EMAIL = "gsharma1298@gmail.com"
-                GIT_USER_NAME = "gsharma1298"
+                GIT_REPO_NAME = "terraform-proj"
+                GIT_EMAIL = "patilraviraj198@gmail.com"
+                GIT_USER_NAME = "ravirajpatil198"
                 IMAGE_NAME = "recommendationservice"
-                REPO_URL = "253291597598.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice"
+                REPO_URL = "193176397880.dkr.ecr.ap-south-1.amazonaws.com/recommendationservice"
                 YAML_FILE = "recommendationservice.yaml"
             }
 
@@ -90,7 +90,7 @@ pipeline {
 
                                 git push \
                                 https://${git_token}@github.com/${GIT_USER_NAME}/${GIT_REPO_NAME}.git \
-                                HEAD:master
+                                HEAD:dev
                             fi
                         '''
                     }
